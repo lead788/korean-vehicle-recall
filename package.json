@@ -1,0 +1,53 @@
+{
+  "name": "korean-vehicle-recall",
+  "version": "1.0.0",
+  "description": "차량의 리콜 대상 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean vehicle is subject to a manufacturer recall.",
+  "keywords": [
+    "korean",
+    "korea",
+    "vehicle-recall",
+    "car-recall",
+    "recall-check",
+    "자동차리콜",
+    "리콜조회",
+    "리콜대상",
+    "차량리콜",
+    "중고차",
+    "차량안전",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/vehicle_recall?utm_source=npm&utm_medium=lib&utm_campaign=korean-vehicle-recall",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-vehicle-recall.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-vehicle-recall/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
