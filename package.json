@@ -1,6 +1,6 @@
 {
   "name": "korean-vehicle-recall",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "차량의 리콜 대상 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean vehicle is subject to a manufacturer recall. | checkVehicleRecall() | APICK REST API client",
   "keywords": [
     "korean",
